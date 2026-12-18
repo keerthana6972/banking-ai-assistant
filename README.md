@@ -1,2 +1,2 @@
-# banking-ai-assisstant
+# banking-ai-assistant
 AI Assistant for banking application
